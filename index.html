@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <img src="images/2a0b459d4118c5453651bf56170b150f.png" class="logo">
+                <ul>
+                    <li><a href="#header">home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#Portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-text">
+                <p>Computer Science Student</p>
+                <h1>Hi , I'm <span>Zi Sheng</span> <br> from TARUMT</h1>
+            </div>
+        </div>
+    </div>
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="images/thisisme.jpg" >
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p>Resourceful and dedicated University student with excellent analytical skills and a demonstrated commitment to provide a great service. Strong organizational 
+                        abilities with proven successes managing multiple academic event projects and 
+                        volunteering events. Well-rounded and professional team player that able to communicate well with others, 
+                        dedicated to continuing academic pursuits at a collegiate level. 
+                        I am eager to learn and gain as much experience as possible.
+                    </p>
+                    
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                        <p class="tab-links"onclick="opentab('experience')">Experience</p>
+                        <p class="tab-links"onclick="opentab('education')">Education</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>UI/UX</span><br>Designing Web/App interfaces</li>
+                            <li><span>Web Development</span><br>Web app Development(CSS/HTML)</li>
+                            <li><span>App Development</span><br>Building Android/Ios apps(Flutter/Dart)</li>
+                        </ul>
+                    </div>
+
+                     <div class="tab-contents" id="experience">
+                        <ul>
+                            <li><span>Assignment projects</span><br>Basic Library System<br>Basic Online Shopping System<br>
+                            Basic Inventory Management Mobile Application<br>Basic Friend Recommend System<br>Basic Graduation System</li>
+                        </ul>
+                    </div>
+
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>2018-2023</span><br>TSUN JIN HIGH SCHOOL</li>
+                            <li><span>2024-2026</span><br>TUNKU ABDUL RAHMAN UNIVERSITY OF MANAGEMENT AND TECHNOLOGY </li>
+                        </ul>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="Portfolio">
+        <div class="container">
+            <h1 class="sub-title">My Works/Assignments</h1>
+            <div class="work-list">
+                <div class="work">
+                    <img src="images/work-1.png" >
+                    <div class="layer">
+                        <h3>Basic Social Media App</h3>
+                        <p>A basic social media app that is able to show recommend friends and mutual friends</p>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/istockphoto-1484852942-612x612.jpg" >
+                     <div class="layer">
+                        <h3>Basic Inventory Management App</h3>
+                        <p>A basic Inventory Management app that is able to add/remove inventory and informs user when theres low stock</p>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/work-3.png" >
+                     <div class="layer">
+                        <h3>Basic Online Shopping App</h3>
+                        <p>A basic Online Shopping app that is able to add/remove items in cart and pay for their items and check what had they bought</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1 class="sub-title">Contact Me</h1>
+                    <p><i class="fa-solid fa-envelope"></i>zisheng50@gmail.com</p>
+                    <p><i class="fa-solid fa-phone"></i>+60 183953933</p>
+                    <div class="social-icons">
+                        <a href="https://github.com/zisheng12"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://www.facebook.com/ZiSheng123/"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="https://www.instagram.com/"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                    <a href="images/Yong Zi Sheng CV.pdf" download class="btn">Download CV</a>
+                </div>
+                 <div class="contact-right">
+                    <h1>Thank you for looking!!!</h1>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+        var tablinks = document.getElementsByClassName("tab-links");
+        var tabcontents = document.getElementsByClassName("tab-contents");
+        function opentab(tabname){
+            for(tablink of tablinks){
+                tablink.classList.remove("active-link");
+            }
+            for(tabcontent of tabcontents){
+                tabcontent.classList.remove("active-tab");
+            }
+            event.currentTarget.classList.add("active-link");
+            document.getElementById(tabname).classList.add("active-tab");
+        }
+    </script>
+</body>
+</html>
